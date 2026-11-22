@@ -4,7 +4,7 @@
   "description": "剑桥折刀的个人博客 - Cambridge Folding Knife's Personal Blog",
   "scripts": {
     "dev": "vuepress dev docs",
-    "build": "vuepress build docs",
+    "build": "node --max-old-space-size=4096 ./node_modules/vuepress/bin/vuepress.js build docs",
     "serve": "vuepress serve docs"
   },
   "keywords": [
