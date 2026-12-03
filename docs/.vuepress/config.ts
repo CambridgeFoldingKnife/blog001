@@ -145,6 +145,92 @@ export default defineUserConfig({
             }
         `],
 
+        // 文章内嵌动画 iframe（Android布局与标签动画入门.md）
+        ['style', {}, `
+            .layout-demo iframe {
+                width: 100%;
+                height: 900px;
+                border: 1px solid #e3e3e3;
+                border-radius: 8px;
+                background: #0b0f14;
+            }
+            .layout-demo .demo-open {
+                display: inline-block;
+                margin-top: 8px;
+                font-size: 13px;
+            }
+        `],
+
+        // 首页右侧栏：Categories/Tags 过多撑裂页面的修复
+        // 根因：右栏标签几十个，高度远超左侧文章列表，把整页撑高，左侧下方留白。
+        // 方案：右栏限高一屏 + 内部滚动（与左栏高度解绑），
+        //       Tags 默认只显示前 18 个、Categories 前 8 个，底部渐隐 + 展开/收起按钮。
+        ['style', {}, `
+            .home-blog-content .info-wrapper {
+                max-height: calc(100vh - 6.5rem);
+                overflow-y: auto;
+                scrollbar-width: thin;
+                scrollbar-color: rgba(128, 128, 128, 0.35) transparent;
+            }
+            .home-blog-content .info-wrapper::-webkit-scrollbar {
+                width: 6px;
+            }
+            .home-blog-content .info-wrapper::-webkit-scrollbar-thumb {
+                background: rgba(128, 128, 128, 0.35);
+                border-radius: 3px;
+            }
+            .home-blog-content .info-wrapper::-webkit-scrollbar-track {
+                background: transparent;
+            }
+
+            /* 折叠态：隐藏超出阈值的条目（第 19 个及以后的标签、第 9 个及以后的分类） */
+            .home-blog-content .info-wrapper .tag-wrapper.is-collapsed .tag-item:nth-child(n + 19),
+            .home-blog-content .info-wrapper .category-wrapper.is-collapsed .category-item:nth-child(n + 9) {
+                display: none;
+            }
+
+            /* 折叠态底部渐隐，暗示下方还有更多 */
+            .home-blog-content .info-wrapper .tag-wrapper.is-collapsed {
+                -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 16px), transparent);
+                mask-image: linear-gradient(to bottom, #000 calc(100% - 16px), transparent);
+            }
+
+            /* 展开 / 收起按钮 */
+            .home-blog-content .info-wrapper .expand-toggle {
+                display: block;
+                width: 100%;
+                margin-top: 4px;
+                padding: 7px 0;
+                font-size: 12px;
+                line-height: 1.4;
+                color: #5d67e8;
+                background: transparent;
+                border: 1px dashed rgba(93, 103, 232, 0.45);
+                border-radius: 8px;
+                cursor: pointer;
+                transition: background 0.2s, border-color 0.2s;
+            }
+            .home-blog-content .info-wrapper .expand-toggle:hover {
+                background: rgba(93, 103, 232, 0.08);
+                border-style: solid;
+            }
+
+            /* 暗色模式适配 */
+            html.dark .home-blog-content .info-wrapper .expand-toggle {
+                color: #8b93f0;
+                border-color: rgba(139, 147, 240, 0.45);
+            }
+            html.dark .home-blog-content .info-wrapper .expand-toggle:hover {
+                background: rgba(139, 147, 240, 0.12);
+            }
+            html.dark .home-blog-content .info-wrapper {
+                scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+            }
+            html.dark .home-blog-content .info-wrapper::-webkit-scrollbar-thumb {
+                background: rgba(255, 255, 255, 0.25);
+            }
+        `],
+
         // Umami 统计分析
         ['script', {
             defer: true,

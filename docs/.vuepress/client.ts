@@ -127,6 +127,62 @@ export default defineClientConfig({
                 }
             }, 1000);
         }
+
+        // 首页右侧栏 Categories / Tags 折叠展开
+        // 标签过多时默认只显示一部分，点按钮展开/收起，避免侧栏过长撑裂页面
+        if (typeof window !== 'undefined') {
+            const initCollapseToggles = () => {
+                // [列表 class, 默认可见条数, 按钮文案单位]
+                const targets = [
+                    { list: 'category-wrapper', limit: 8, unit: '个分类' },
+                    { list: 'tag-wrapper', limit: 18, unit: '个标签' },
+                ];
+
+                targets.forEach(({ list, limit, unit }) => {
+                    const ul = document.querySelector<HTMLElement>(`.home-blog-content .${list}`);
+                    if (!ul) return;
+
+                    const total = ul.children.length;
+                    // 条目不多时无需折叠，同时清掉可能残留的旧按钮
+                    const oldBtn = ul.nextElementSibling?.classList.contains('expand-toggle')
+                        ? ul.nextElementSibling
+                        : null;
+                    if (total <= limit) {
+                        ul.classList.remove('is-collapsed');
+                        oldBtn?.remove();
+                        return;
+                    }
+
+                    // 已初始化过则跳过，避免重复插入按钮
+                    if (ul.classList.contains('is-collapsed') && oldBtn) return;
+
+                    ul.classList.add('is-collapsed');
+
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.className = 'expand-toggle';
+                    btn.textContent = `展开全部 ${total} ${unit}`;
+
+                    btn.addEventListener('click', () => {
+                        const collapsed = ul.classList.toggle('is-collapsed');
+                        btn.textContent = collapsed
+                            ? `展开全部 ${total} ${unit}`
+                            : '收起';
+                    });
+
+                    ul.insertAdjacentElement('afterend', btn);
+                });
+            };
+
+            // 首屏渲染 + 路由切换后重新初始化（VuePress 是 SPA）
+            setTimeout(initCollapseToggles, 800);
+            setTimeout(initCollapseToggles, 1600);
+            if ((window as any).__VUEPRESS_ROUTER__) {
+                (window as any).__VUEPRESS_ROUTER__.afterEach(() => {
+                    setTimeout(initCollapseToggles, 600);
+                });
+            }
+        }
     },
 
     setup() {
