@@ -28,13 +28,12 @@ Android 是目前市场占有率最高的移动操作系统，Kotlin 是 Google 
 ### [第二章：Kotlin 基础语法](02-kotlin-basics/) ⭐⭐⭐⭐⭐
 - Kotlin 初识与运行原理
 - 认识 MainActivity 与项目结构
-- 变量、基本数据类型与类型推断
-- 流程控制语句
-- 集合操作
-- 函数与面向对象
+- 变量、基本数据类型与空安全
+- 流程控制语句、集合操作
+- 函数与面向对象、高阶函数与回调
 - 类的继承、接口实现
 - data class、object 单例、伴生对象、枚举
-- Lambda 表达式
+- 扩展函数、泛型、异常处理、作用域函数
 
 ### [第三章：Android 基础开发](03-android-basics/) 
 - SharedPreferences 持久化
