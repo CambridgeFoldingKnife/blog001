@@ -1,5 +1,6 @@
 ---
 title: RecyclerView 基础
+description: "RecyclerView 基础：View 复用机制及为何用它替代 LinearLayout 列表"
 date: 2026-12-07
 categories:
   - Android

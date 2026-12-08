@@ -1,5 +1,6 @@
 ---
 title: AndroidManifest.xml 入门
+description: "AndroidManifest.xml 入门：组件注册、启动页 intent-filter 与 exported 权限配置"
 date: 2026-12-07
 categories:
   - Android

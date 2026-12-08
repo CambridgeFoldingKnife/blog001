@@ -1,5 +1,6 @@
 ---
 title: Activity 常用 API 手册
+description: "Activity 常用 API 手册：Context、Intent、LayoutInflater 与 View 接口整理"
 date: 2026-12-07
 categories:
   - Android

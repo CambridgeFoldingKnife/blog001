@@ -1,5 +1,6 @@
 ---
 title: Kotlin 初识与运行原理
+description: "Kotlin 初识与运行原理：认识 Kotlin 语言定位、Android 官方支持及基于 JVM 的运行机制与配置"
 date: 2026-11-19
 categories:
   - Android

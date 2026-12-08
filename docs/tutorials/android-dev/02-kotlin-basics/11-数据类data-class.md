@@ -1,5 +1,6 @@
 ---
 title: 数据类 data class
+description: "数据类 data class：自动生成 equals、hashCode、toString 及 copy 方法的便捷用法"
 date: 2026-11-19
 categories:
   - Android

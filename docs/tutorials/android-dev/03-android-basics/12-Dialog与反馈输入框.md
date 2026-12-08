@@ -1,5 +1,6 @@
 ---
 title: Dialog 与反馈输入框
+description: "Dialog 与反馈输入框：居中弹窗在反馈输入、确认框等场景的使用"
 date: 2026-12-07
 categories:
   - Android

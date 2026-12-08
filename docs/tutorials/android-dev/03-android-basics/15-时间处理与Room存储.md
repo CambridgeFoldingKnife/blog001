@@ -1,5 +1,6 @@
 ---
 title: 时间处理与 Room 存储
+description: "时间处理与 Room 存储：SQLite 日期时间类型与时间戳存储方案"
 date: 2026-12-07
 categories:
   - Android

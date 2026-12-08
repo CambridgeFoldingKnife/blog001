@@ -1,5 +1,6 @@
 ---
 title: ConstraintLayout 约束属性
+description: "ConstraintLayout 约束属性详解：四边对齐约束的写法与统一规律"
 date: 2026-12-07
 categories:
   - Android

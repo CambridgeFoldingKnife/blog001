@@ -1,5 +1,6 @@
 ---
 title: dp、sp、px 的关系
+description: "dp、sp、px 与屏幕密度关系详解，掌握 Android 布局尺寸单位换算"
 date: 2026-12-07
 categories:
   - Android

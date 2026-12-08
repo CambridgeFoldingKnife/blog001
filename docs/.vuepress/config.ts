@@ -1,6 +1,7 @@
 import { defineUserConfig } from 'vuepress'
 import { viteBundler } from '@vuepress/bundler-vite'
 import { recoTheme } from 'vuepress-theme-reco'
+import { sitemapPlugin } from '@vuepress/plugin-sitemap'
 // import { docsearchPlugin } from '@vuepress/plugin-docsearch' // 已改用主题内置 Algolia
 
 /**
@@ -44,6 +45,52 @@ const baguPostsPlugin = () => ({
     },
 })
 
+/**
+ * GEO 结构化数据插件
+ * 给所有带 date 的文章页注入 BlogPosting JSON-LD，供搜索引擎和 AI 引擎识别。
+ */
+const blogPostingPlugin = () => ({
+    name: 'geo-blogposting',
+    extendsPage(page: any) {
+        const fm = page.frontmatter || {}
+        if (!fm.date) return
+        const path = page.path || ''
+        if (path === '/' || path === '/404.html') return
+        const jsonLd = JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'BlogPosting',
+            headline: page.title || fm.title || '',
+            url: `https://camknife.me${path}`,
+            datePublished: fm.date,
+            author: { '@type': 'Person', name: fm.author || '剑桥折刀' },
+            publisher: { '@type': 'Person', name: '剑桥折刀' },
+            inLanguage: 'zh-CN',
+        })
+        const head = fm.head || []
+        head.push(['script', { type: 'application/ld+json' }, jsonLd])
+        fm.head = head
+    },
+})
+
+// 全局结构化数据：网站实体 + 作者实体（GEO/SEO 用，注入 <head>）
+const siteJsonLd = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: '剑桥折刀的博客',
+    url: 'https://camknife.me',
+    description: '分享技术、记录生活',
+    inLanguage: 'zh-CN',
+})
+
+const personJsonLd = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: '剑桥折刀',
+    url: 'https://camknife.me',
+    email: 'mailto:3144253125@qq.com',
+    sameAs: ['https://github.com/CambridgeFoldingKnife'],
+})
+
 export default defineUserConfig({
     lang: 'zh-CN',
     title: '剑桥折刀的博客',
@@ -59,14 +106,20 @@ export default defineUserConfig({
     // 使用 Vite 打包工具
     bundler: viteBundler(),
 
-    // 插件：生成今日八股列表数据
-    plugins: [baguPostsPlugin()],
+    // 插件：生成今日八股列表数据 + sitemap
+    plugins: [
+        baguPostsPlugin(),
+        blogPostingPlugin(),
+        sitemapPlugin({ hostname: 'https://camknife.me' }),
+    ],
 
     // Markdown 配置 - 启用 HTML 支持
     markdown: {
         html: true,
     },
     head: [
+        ['script', { type: 'application/ld+json' }, siteJsonLd],
+        ['script', { type: 'application/ld+json' }, personJsonLd],
         ['meta', { name: 'viewport', content: 'width=device-width,initial-scale=1,user-scalable=no' }],
         ['meta', { name: 'keywords', content: '剑桥折刀,Cambridge Folding Knife,博客,技术博客,Java,Python,前端开发' }],
         ['meta', { name: 'author', content: '剑桥折刀' }],

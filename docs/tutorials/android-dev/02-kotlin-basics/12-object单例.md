@@ -1,5 +1,6 @@
 ---
 title: object 关键字与单例
+description: "object 关键字与单例：用 object 一行实现单例及 object 表达式的常见用法"
 date: 2026-11-19
 categories:
   - Android

@@ -1,5 +1,6 @@
 ---
 title: RecyclerView 与 Adapter 入门总结
+description: "RecyclerView 与 Adapter 入门：Adapter 函数执行时机与关卡数据传递"
 date: 2026-12-07
 categories:
   - Android

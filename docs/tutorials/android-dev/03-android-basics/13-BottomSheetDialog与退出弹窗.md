@@ -1,5 +1,6 @@
 ---
 title: BottomSheetDialog 与退出弹窗
+description: "BottomSheetDialog 与退出弹窗：底部滑出确认框的场景与用法"
 date: 2026-12-07
 categories:
   - Android

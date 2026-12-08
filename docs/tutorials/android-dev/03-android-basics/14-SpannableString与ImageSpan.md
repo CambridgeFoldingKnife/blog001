@@ -1,5 +1,6 @@
 ---
 title: SpannableString 与 ImageSpan
+description: "SpannableString 与 ImageSpan 实现文字中间插入图片的方法"
 date: 2026-12-07
 categories:
   - Android

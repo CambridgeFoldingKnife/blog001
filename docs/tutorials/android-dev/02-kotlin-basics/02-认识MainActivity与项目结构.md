@@ -1,5 +1,6 @@
 ---
 title: 认识 MainActivity 与项目结构
+description: "认识 MainActivity 与项目结构：逐行解读 MainActivity.kt 代码及各关键文件的作用"
 date: 2026-11-19
 categories:
   - Android
