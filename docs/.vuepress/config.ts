@@ -319,7 +319,8 @@ export default defineUserConfig({
         navbar: [
             { text: '首页', link: '/', icon: 'IconHome' },
             { text: 'Android移动端', link: '/tutorials/android-dev/', icon: 'IconBook' },
-            { text: '今日八股（秋招日记）', link: '/bagu/', icon: 'IconBagu' },
+            // 今日八股暂时从导航栏隐藏，页面与内容保留，需要时取消注释即可恢复
+            // { text: '今日八股（秋招日记）', link: '/bagu/', icon: 'IconBagu' },
             { text: '教程中心', link: '/tutorials/', icon: 'IconBook' },
             { text: '技术文章', link: '/posts.html', icon: 'IconArticle' },
             { text: '友情链接', link: '/friendship/', icon: 'IconGift' },
