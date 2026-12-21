@@ -127,7 +127,13 @@ title: Kotlin 基础语法
 - 怎么选
 - 常见坑
 
-### 19. 协程（整理中）
+### [19. 协程](19-协程.md)
+- 为什么需要协程、回调地狱的替代方案
+- suspend 挂起函数与 `delay`
+- launch 与 async 的区别
+- coroutineScope 并发执行
+- Dispatchers 调度器与线程切换
+- 定时循环、Job 与协程取消
 
 ## 🎯 学习目标
 
