@@ -1,5 +1,6 @@
 ---
 title: 我打通了一套AI自动写公众号的全流程
+permalink: /blogs/ai-wechat-article-workflow.html
 date: 2026-05-01
 categories:
   - AI工具

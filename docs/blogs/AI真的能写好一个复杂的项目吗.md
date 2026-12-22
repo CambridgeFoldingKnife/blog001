@@ -1,5 +1,6 @@
 ---
 title: AI能做好一个复杂项目吗
+permalink: /blogs/ai-write-complex-project.html
 date: 2026-03-30
 categories:
   - 人工智能

@@ -1,5 +1,6 @@
 ---
 title: 深入理解RAG技术：从分片到向量检索的全流程解析
+permalink: /blogs/rag-principle.html
 date: 2026-04-04
 categories:
   - AI大模型

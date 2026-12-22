@@ -1,5 +1,6 @@
 ---
 title: Claude-Code使用 -最常用的就这几点
+permalink: /blogs/claude-code-essentials.html
 date: 2026-05-08
 categories:
   - AI工具

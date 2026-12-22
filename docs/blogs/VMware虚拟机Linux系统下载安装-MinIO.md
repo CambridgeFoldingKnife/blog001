@@ -1,5 +1,6 @@
 ---
 title: VMware虚拟机Linux系统下载安装MinIO
+permalink: /blogs/vmware-linux-minio.html
 date: 2025-11-05
 categories:
   - 对象存储

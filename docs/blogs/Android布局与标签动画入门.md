@@ -1,5 +1,6 @@
 ---
 title: Android 布局与标签 · 动画入门
+permalink: /blogs/android-layout-animation.html
 date: 2026-12-03
 categories:
   - Android

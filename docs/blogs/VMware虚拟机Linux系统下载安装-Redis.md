@@ -1,5 +1,6 @@
 ---
 title: VMware虚拟机Linux系统下载安装Redis
+permalink: /blogs/vmware-linux-redis.html
 date: 2025-11-05
 categories:
   - 数据库

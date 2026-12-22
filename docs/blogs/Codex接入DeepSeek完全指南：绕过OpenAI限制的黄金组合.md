@@ -1,5 +1,6 @@
 ---
 title: Codex接入DeepSeek完全指南：绕过OpenAI限制的黄金组合
+permalink: /blogs/codex-deepseek-guide.html
 date: 2026-06-11
 categories:
   - AI工具

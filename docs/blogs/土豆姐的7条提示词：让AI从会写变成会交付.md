@@ -1,5 +1,6 @@
 ---
 title: 最近刷屏的「土豆姐提示词」：7 句话，让 AI 从「会写」变成「会交付」
+permalink: /blogs/potato-7-prompts.html
 date: 2026-12-17
 categories:
   - AI工具

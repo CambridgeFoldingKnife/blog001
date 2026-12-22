@@ -1,5 +1,6 @@
 ---
 title: 用四个认知象限驾驭 AI Coding 与软件架构设计
+permalink: /blogs/ai-coding-four-quadrants.html
 date: 2026-09-17
 categories:
   - AI工具

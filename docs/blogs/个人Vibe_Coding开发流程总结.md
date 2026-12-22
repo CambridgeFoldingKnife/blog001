@@ -1,5 +1,6 @@
 ---
 title: 个人Vibe_Coding开发流程总结
+permalink: /blogs/vibe-coding-workflow-summary.html
 date: 2026-05-13
 categories:
 - AI工具

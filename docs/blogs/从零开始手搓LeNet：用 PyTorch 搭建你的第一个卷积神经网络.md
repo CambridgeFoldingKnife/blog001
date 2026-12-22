@@ -1,5 +1,6 @@
 ---
 title: 从零开始手搓LeNet：用 PyTorch 搭建你的第一个卷积神经网络
+permalink: /blogs/lenet-pytorch-cnn.html
 date: 2026-05-20
 categories:
   - 深度学习

@@ -1,5 +1,6 @@
 ---
 title: Vibe Coding 必备的 5 个对抗式审查 Prompt：让 AI 自己挑自己的刺
+permalink: /blogs/vibe-coding-adversarial-review.html
 date: 2026-06-30
 categories:
   - AI工具

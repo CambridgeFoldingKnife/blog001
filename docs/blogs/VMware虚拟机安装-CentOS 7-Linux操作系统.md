@@ -1,5 +1,6 @@
 ---
 title: VMware虚拟机安装CentOS 7 Linux操作系统
+permalink: /blogs/vmware-centos7.html
 date: 2025-11-05
 categories:
   - 运维部署

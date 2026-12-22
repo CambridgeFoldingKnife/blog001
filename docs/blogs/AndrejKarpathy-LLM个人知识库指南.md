@@ -1,5 +1,6 @@
 ---
 title: 如何用 LLM 构建个人知识库：Andrej Karpathy+LLM＋复利工程
+permalink: /blogs/karpathy-llm-knowledge-base.html
 date: 2026-05-02
 categories:
   - AI工具

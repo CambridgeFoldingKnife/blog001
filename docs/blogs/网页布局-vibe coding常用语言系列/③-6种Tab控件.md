@@ -1,5 +1,6 @@
 ---
 title: 网页布局-vibe coding常用"黑话"③：6种Tab控件一篇看懂
+permalink: /blogs/web-layout-03-tab-widgets.html
 date: 2026-09-01
 categories:
   - AI工具

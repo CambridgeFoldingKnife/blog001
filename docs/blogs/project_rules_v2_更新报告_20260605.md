@@ -1,5 +1,6 @@
 ---
 title: 让你的Wiki知识库学会"自我进化"——踩坑后升级全记录
+permalink: /blogs/project-rules-v2-update-report.html
 date: 2026-06-05
 categories:
   - 知识管理

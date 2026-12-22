@@ -1,5 +1,6 @@
 ---
 title: DeepSeek+Cursor+Devbox+Sealos带你零代码搞定实战项目开发
+permalink: /blogs/deepseek-cursor-devbox-sealos.html
 date: 2025-11-03
 categories:
   - AI开发

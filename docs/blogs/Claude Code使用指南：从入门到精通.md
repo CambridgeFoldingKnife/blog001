@@ -1,5 +1,6 @@
 ---
 title: Claude Code使用指南：从入门到精通
+permalink: /blogs/claude-code-guide.html
 date: 2026-04-28
 categories:
   - 人工智能

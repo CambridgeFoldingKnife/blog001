@@ -1,5 +1,6 @@
 ---
 title: Java实现延迟任务的四种方案：从DelayQueue到时间轮算法
+permalink: /blogs/java-delay-task.html
 date: 2026-04-03
 categories:
   - Java
