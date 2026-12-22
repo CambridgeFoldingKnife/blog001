@@ -1,5 +1,6 @@
 ---
 title: HTTP 与 HTTPS 发展史：从 HTTP/1.1 的瓶颈到 HTTP/3
+permalink: /blogs/http-https-history.html
 description: "梳理 HTTP 从 0.9 到 HTTP/3、HTTPS 从 SSL 到 TLS 1.3 的演进，讲清 HTTP/1.1 的性能瓶颈、HTTP/2 与 HTTP/3 各自解决什么问题，以及背后的推动者"
 date: 2026-12-22
 categories:
