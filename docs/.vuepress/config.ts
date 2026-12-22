@@ -297,11 +297,11 @@ export default defineUserConfig({
         style: '@vuepress-reco/style-default',
 
         // Logo
-        logo: '/logo.png',
+        logo: '/logo.webp',
 
         // 作者信息
   author: '剑桥折刀',
-        authorAvatar: '/avatar.png',
+        authorAvatar: '/avatar.webp',
 
         // 最后更新时间
         lastUpdatedText: '最后更新时间',

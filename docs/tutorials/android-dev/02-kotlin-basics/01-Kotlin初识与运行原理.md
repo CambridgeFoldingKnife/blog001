@@ -22,7 +22,7 @@ author: 剑桥折刀
 
 Kotlin 是 JetBrains 在 2011 年推出的一门静态类型编程语言，它最大的特点是"兼容 Java 生态，但写起来更省事"。2017 年 Google I/O 大会上，Kotlin 被宣布为 Android 官方支持语言；2019 年 Google 进一步提出 Kotlin First，新项目默认就用 Kotlin。
 
-<img src="/images/android-dev/git-token_00-Kotlin初识-1.png" alt="Kotlin 官方介绍与语言定位" style="zoom:50%;" />
+<img src="/images/android-dev/git-token_00-Kotlin初识-1.webp" alt="Kotlin 官方介绍与语言定位" style="zoom:50%;" />
 
 所以你现在打开 Android Studio 新建项目，语言选项里默认就是 Kotlin，这不是潮流，是官方推荐路线。
 
@@ -89,7 +89,7 @@ fun main() {
 
 去 Android 开发者官网下载最新稳定版 Android Studio，安装过程基本一路 Next。首次启动时它会引导你下载 SDK，这一步建议保持网络通畅，不然会很慢。
 
-<img src="/images/android-dev/git-token_00-Kotlin初识-3.png" alt="Android Studio 安装与 SDK 配置界面" style="zoom:50%;" />
+<img src="/images/android-dev/git-token_00-Kotlin初识-3.webp" alt="Android Studio 安装与 SDK 配置界面" style="zoom:50%;" />
 
 安装完成后注意两点：
 
@@ -100,7 +100,7 @@ fun main() {
 
 打开 Android Studio，依次点击 `New Project` → 选择 `Empty Activity` → 在语言（Language）一栏确认是 `Kotlin` → 点 `Finish`。
 
-<img src="/images/android-dev/git-token_00-Kotlin初识-2.png" alt="新建 Android 项目时选择 Kotlin 语言" style="zoom:50%;" />
+<img src="/images/android-dev/git-token_00-Kotlin初识-2.webp" alt="新建 Android 项目时选择 Kotlin 语言" style="zoom:50%;" />
 
 项目创建完成后，Gradle 会自动同步依赖。第一次同步会比较久，耐心等进度条走完。
 

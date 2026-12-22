@@ -71,7 +71,7 @@ footer:
 <div class="profile-widget">
 <!-- Bottom right trigger button -->
 <div class="profile-trigger" id="profileTrigger">
-<img src="/avatar.png" alt="Cambridge Folding Knife" />
+<img src="/avatar.webp" alt="Cambridge Folding Knife" />
 <div class="pulse-ring"></div>
 </div>
 
@@ -80,7 +80,7 @@ footer:
 <div class="profile-card">
 <div class="profile-header">
 <div class="profile-avatar">
-<img src="/avatar.png" alt="Cambridge Folding Knife" />
+<img src="/avatar.webp" alt="Cambridge Folding Knife" />
 </div>
 <div class="profile-name">Cambridge Folding Knife</div>
 <button class="close-btn" id="closeBtn">✕</button>

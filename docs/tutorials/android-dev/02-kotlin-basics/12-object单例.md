@@ -45,7 +45,7 @@ fun main() {
 }
 ```
 
-<img src="/images/android-dev/02-kotlin基础语法_10-object关键字-单例-1.png" alt="Kotlin object 关键字定义单例" style="zoom:50%;" />
+<img src="/images/android-dev/02-kotlin基础语法_10-object关键字-单例-1.webp" alt="Kotlin object 关键字定义单例" style="zoom:50%;" />
 
 它有三个特点，正好对应笔记里的三句话：以 `object` 关键字开头；全局 App 共用一个实例；使用时不需要实例化，直接 `类名.方法名`。
 

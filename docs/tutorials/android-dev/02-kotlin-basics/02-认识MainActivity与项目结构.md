@@ -64,7 +64,7 @@ fun GreetingPreview() {
 }
 ```
 
-<img src="/images/android-dev/02-kotlin基础语法_01-代码知识点-1.png" alt="MainActivity.kt 默认代码结构" style="zoom:50%;" />
+<img src="/images/android-dev/02-kotlin基础语法_01-代码知识点-1.webp" alt="MainActivity.kt 默认代码结构" style="zoom:50%;" />
 
 ### 1.2 setContent 是界面入口
 

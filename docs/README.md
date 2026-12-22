@@ -70,7 +70,7 @@ footer:
 <div class="profile-widget">
 <!-- 右下角触发按钮 -->
 <div class="profile-trigger" id="profileTrigger">
-<img src="/avatar.png" alt="剑桥折刀" />
+<img src="/avatar.webp" alt="剑桥折刀" />
 <div class="pulse-ring"></div>
 </div>
 
@@ -79,7 +79,7 @@ footer:
 <div class="profile-card">
 <div class="profile-header">
 <div class="profile-avatar">
-<img src="/avatar.png" alt="剑桥折刀" />
+<img src="/avatar.webp" alt="剑桥折刀" />
 </div>
 <div class="profile-name">剑桥折刀</div>
 <button class="close-btn" id="closeBtn">✕</button>
