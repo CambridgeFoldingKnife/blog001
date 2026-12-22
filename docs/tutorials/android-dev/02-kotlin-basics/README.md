@@ -133,6 +133,7 @@ title: Kotlin 基础语法
 - launch 与 async 的区别
 - coroutineScope 并发执行
 - Dispatchers 调度器与线程切换
+- lifecycleScope 与 viewModelScope 的生命周期绑定对比
 - 定时循环、Job 与协程取消
 
 ## 🎯 学习目标
