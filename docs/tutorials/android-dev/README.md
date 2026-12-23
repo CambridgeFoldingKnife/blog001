@@ -20,10 +20,12 @@ Android 是目前市场占有率最高的移动操作系统，Kotlin 是 Google 
 ## 📖 学习路线
 
 ### [第一章：开发环境与工程结构](01-environment/) 
-- Android Studio 环境搭建
-- 安卓项目的启动顺序
+- Android Studio 环境搭建（SDK、模拟器、真机调试）
+- 从点击图标到界面显示
 - 修改 App 名称和图标
+- Gradle 与 Maven 是什么关系、如何配置国内镜像
 - libs.versions.toml 依赖版本管理
+- 工程配置文件详解
 
 ### [第二章：Kotlin 基础语法](02-kotlin-basics/) ⭐⭐⭐⭐⭐
 - Kotlin 初识与运行原理
